@@ -1,0 +1,34 @@
+site_name: POE2 繁中教學
+site_url: https://mingchuno.github.io/poe2-wiki/
+
+theme:
+  name: readthedocs
+  locale: zh_TW
+  highlightjs: false
+
+plugins:
+  - search:
+      lang: en
+
+nav:
+  - 首頁: index.md
+  - 德魯伊:
+      - 教學總覽: druid/README.md
+      - 變形、資源與三種球: druid/01-resources.md
+      - 物理熊: druid/02-bear.md
+      - 冰凍狼人: druid/03-wolf.md
+      - 飛龍與跨形態連技: druid/04-wyvern.md
+      - 昇華、實戰與排查: druid/05-practice.md
+  - 決鬥者:
+      - 教學總覽: duelist/README.md
+      - 姿態、招架與三種球: duelist/01-stances.md
+      - 資源、鬥旗與昇華: duelist/02-resources.md
+      - 傷害、異常狀態與防禦: duelist/03-damage.md
+      - 清怪、打王與故障排查: duelist/04-rotations.md
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    anchors: warn
+    unrecognized_links: warn
