@@ -25,6 +25,7 @@ nav:
       - 資源、鬥旗與昇華: duelist/02-resources.md
       - 傷害、異常狀態與防禦: duelist/03-damage.md
       - 清怪、打王與故障排查: duelist/04-rotations.md
+      - Endgame Build（Charged Slash 與 Eviscerate）: duelist/05-endgame.md
 
 validation:
   nav:

@@ -101,3 +101,5 @@
 | 上一步要有咩？ | 血姿態 |
 | 點樣建立？ | 浴血之刃（Bloodied Blade）消耗受招架狀態或綠球，出完繼續撳住 |
 | 條件未齊點算？ | 普通準備姿態直接鑽擊，保留流血輸出，等下一次反擊機會 |
+
+下一章 → [Duelist Endgame Build（Charged Slash 與 Eviscerate）](05-endgame.md)

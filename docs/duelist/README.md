@@ -14,6 +14,7 @@
 | [二、資源、鬥旗與昇華](02-resources.md) | 點樣產綠球？榮耀、勇氣、怒氣點樣互相影響？ |
 | [三、傷害、異常狀態與防禦](03-damage.md) | 流血、破甲、感電、曝曬分別幫到邊部分傷害？ |
 | [四、清怪、打王與故障排查](04-rotations.md) | 幾時接招、幾時重新起手？冇小怪、冇球點算？ |
+| [五、Endgame Build（Charged Slash 與 Eviscerate）](05-endgame.md) | Level 44–95 點樣配點、洗點同換裝？幾時加雙 Greentusk 打王？ |
 
 ## 先揀一條路練
 
