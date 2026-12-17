@@ -4,6 +4,17 @@
 
 Reply in Traditional Chinese using conversational Cantonese, even when the user writes in English. Keep PoE2 terms in English exactly as shown in game, including Skills, Supports, Passives, Items, stats and mechanics. Mix English terms into Chinese explanations.
 
+## Freehand MCP
+
+Freehand does not read `.codex/config.toml`. From the repo root, use the local Freehand MCP config:
+
+```sh
+FREEHAND_HOME="$PWD/.freehand" freehand mcp tools poe2brain
+FREEHAND_HOME="$PWD/.freehand" freehand mcp call poe2brain poe2_status '{}'
+```
+
+Set `FREEHAND_HOME` only for MCP commands so Freehand keeps using your normal model sign-in. If a tool is not listed directly, check `poe2_module` for its schema and call it through that tool.
+
 ## Character imports
 
 - For character reviews, inspect the existing poe2brain `main` slot first. Treat it as a snapshot. Verify the character when identifiable, Level, Class and Ascendancy against the user's latest details. File modification time only tells you when the slot was written.
